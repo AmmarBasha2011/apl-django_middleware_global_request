@@ -1,0 +1,20 @@
+{
+  "name": "django_middleware_global_request",
+  "package": "django-middleware-global-request",
+  "version": "1.0.0",
+  "title": "مكتبة django_middleware_global_request — مكتبة django_middleware_global_request للغة APL للغة APL",
+  "description": "مكتبة django_middleware_global_request للغة APL. كلمات عربية للغة APL تلف حزمة django_middleware_global_request.",
+  "entry": "django_middleware_global_request_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-middleware-global-request"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_middleware_global_request"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_middleware_global_request"
+}
