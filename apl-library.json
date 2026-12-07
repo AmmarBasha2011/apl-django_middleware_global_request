@@ -2,7 +2,7 @@
   "name": "django_middleware_global_request",
   "package": "django-middleware-global-request",
   "version": "1.0.0",
-  "title": "مكتبة django_middleware_global_request — مكتبة django_middleware_global_request للغة APL للغة APL",
+  "title": "مكتبة django_middleware_global_request للغة APL",
   "description": "مكتبة django_middleware_global_request للغة APL. كلمات عربية للغة APL تلف حزمة django_middleware_global_request.",
   "entry": "django_middleware_global_request_funcs.py",
   "license": "PSF-2.0",
